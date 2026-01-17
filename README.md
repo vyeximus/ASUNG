@@ -1,0 +1,1 @@
+Custom android app for our airsoft group. It has custom maps, uses real time GPS tracking to show current position of the user on the customized map layer. Map controls and layers are active. Also another tab for rules.
